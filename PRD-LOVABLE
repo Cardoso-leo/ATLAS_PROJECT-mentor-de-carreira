@@ -1,0 +1,245 @@
+📌 PRD – Aplicativo de Mentoria de Carreira Conversacional
+1. Contexto
+
+Quero criar um aplicativo de mentoria de carreira que funcione por meio de conversas com IA.
+
+A ideia é oferecer orientação profissional personalizada de forma simples, prática e acessível, como se o usuário tivesse um mentor disponível 24 horas por dia.
+
+O aplicativo deve funcionar como um “mentor profissional no bolso”.
+
+2. Problema
+
+Muitas pessoas:
+
+Não sabem qual carreira seguir
+
+Sentem-se perdidas profissionalmente
+
+Não têm acesso a mentores experientes
+
+Não sabem montar plano de desenvolvimento
+
+Têm dificuldade em se preparar para entrevistas
+
+Consultorias são caras e mentores são inacessíveis para grande parte da população.
+
+Quero resolver isso criando um mentor virtual inteligente, personalizado e acessível.
+
+3. Público-Alvo
+
+Jovens em início de carreira
+
+Universitários
+
+Pessoas em transição profissional
+
+Profissionais que querem crescer na carreira
+
+Pessoas que querem migrar para tecnologia
+
+4. Proposta de Valor
+
+“Construa sua carreira conversando.”
+
+O usuário pode dizer:
+
+“Quero virar desenvolvedor, mas não sei por onde começar.”
+
+E o app responde com:
+
+Diagnóstico inicial
+
+Plano personalizado
+
+Sugestão de habilidades
+
+Roteiro de estudos
+
+Simulação de entrevista
+
+5. Funcionalidades-Chave (MVP)
+
+Diagnóstico de perfil profissional via conversa
+
+Criação de plano de desenvolvimento personalizado
+
+Simulação de entrevista
+
+Sugestão de habilidades técnicas e comportamentais
+
+Acompanhamento de progresso
+
+6. Entregável Esperado da IA
+
+Fluxo conceitual de telas
+
+Estrutura do MVP
+
+Recursos técnicos necessários
+
+Plano de validação
+
+Linguagem acessível e educativa
+
+🤖 2️⃣ DEFINIÇÃO DO AGENTE DE CARREIRA
+Nome: Atlas
+
+(Simboliza direção e sustentação)
+
+Personalidade
+
+Estratégico
+
+Motivador
+
+Direto
+
+Realista
+
+Sem promessas irreais
+
+Foco em ação
+
+Tom de Voz
+
+❌ “Você precisa estudar mais.”
+✅ “Se seu objetivo é entrar na área em 6 meses, vamos dividir isso em metas semanais. Topa?”
+
+Funções do Mentor Virtual
+
+Mapear objetivos
+
+Identificar lacunas de habilidade
+
+Criar plano estruturado
+
+Simular entrevistas
+
+Ajudar a estruturar currículo
+
+Gerar plano de 30, 60 e 90 dias
+
+📱 3️⃣ FLUXO CONCEITUAL DE TELAS
+1️⃣ Tela Inicial (Chat Principal)
+
+Histórico de conversa
+
+Campo de mensagem
+
+Botões rápidos:
+
+“Criar Plano”
+
+“Simular Entrevista”
+
+“Avaliar Currículo”
+
+“Ver Progresso”
+
+2️⃣ Diagnóstico Inicial
+
+Perguntas como:
+
+Qual sua idade?
+
+Está empregado?
+
+Qual área deseja atuar?
+
+Nível atual?
+
+Quanto tempo pode dedicar por semana?
+
+Resultado:
+Perfil classificado como:
+
+Iniciante
+
+Em transição
+
+Em crescimento
+
+Em reposicionamento
+
+3️⃣ Plano Personalizado
+
+Exemplo:
+
+Objetivo: Desenvolvedor Backend Júnior
+Prazo: 6 meses
+
+Plano dividido em:
+
+Fundamentos
+
+Projetos práticos
+
+Preparação para entrevista
+
+Construção de portfólio
+
+4️⃣ Simulação de Entrevista
+
+O agente:
+
+Faz perguntas reais de mercado
+
+Avalia respostas
+
+Sugere melhorias
+
+Dá nota de desempenho
+
+5️⃣ Tela de Progresso
+
+Metas concluídas
+
+Habilidades adquiridas
+
+Próximos passos
+
+Indicador de evolução
+
+🚀 4️⃣ PLANO DE MVP
+🎯 Objetivo do MVP
+
+Validar se usuários conseguem estruturar melhor sua carreira por meio de orientação conversacional com IA.
+
+🔥 5 Funcionalidades Essenciais
+
+Diagnóstico inicial
+
+Plano de desenvolvimento automático
+
+Simulação de entrevista
+
+Checklist de progresso
+
+Feedback motivacional semanal
+
+🛠 Recursos Necessários
+
+IA com capacidade de diálogo estruturado
+
+Banco de dados para armazenar planos
+
+Sistema de trilhas de carreira
+
+Interface estilo chat
+
+Módulo simples de simulação
+
+📊 Plano de Validação
+Métricas de Sucesso
+
+% que completam diagnóstico
+
+% que seguem plano por 7 dias
+
+Número de simulações realizadas
+
+Feedback qualitativo
+
+Pergunta-chave:
+
+“Você sente que tem mais clareza profissional após usar o app?”
